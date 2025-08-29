@@ -124,27 +124,7 @@ npm run preview
 └── public/            # 静态资源
 ```
 
-## 🌐 部署地址配置
 
-### 在线体验地址
-请将以下地址替换为你的实际部署地址：
-
-- **主域名**: `https://tools.yourdomain.com`
-- **备用域名**: `https://dev-tools.netlify.app` 
-- **GitHub Pages**: `https://yourusername.github.io/spider`
-
-### 工具直达链接
-```
-首页: https://tools.yourdomain.com/
-加密解密: https://tools.yourdomain.com/crypto-tool
-Base64转换: https://tools.yourdomain.com/base64-image-tool  
-Cookie格式化: https://tools.yourdomain.com/cookie-formatter
-JSON格式化: https://tools.yourdomain.com/json-formatter
-JS格式化: https://tools.yourdomain.com/js-formatter
-URL编码: https://tools.yourdomain.com/url-encoder
-时间戳转换: https://tools.yourdomain.com/time-converter
-cURL转换: https://tools.yourdomain.com/curl-converter
-```
 
 ## 📂 图片目录结构
 
@@ -216,7 +196,7 @@ EXPOSE 80
 ## 📞 联系方式
 
 如有问题或建议，请通过以下方式联系：
-- 提交 [GitHub Issue](https://github.com/your-repo/issues)
+- 提交 [GitHub Issue](https://github.com/MyNameWax/SpiderTools/issues)
 - 发送邮件至 [waxjava04@163.com](mailto:waxjava04@163.com)
 
 ---
